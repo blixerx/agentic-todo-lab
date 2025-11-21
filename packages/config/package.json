@@ -1,0 +1,11 @@
+{
+  "name": "@agentic-todos/config",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/llmConfig.js",
+  "types": "./dist/llmConfig.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  }
+}

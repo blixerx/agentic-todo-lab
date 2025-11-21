@@ -1,0 +1,14 @@
+{
+  "name": "@agentic-todos/store",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/todoStore.js",
+  "types": "./dist/todoStore.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@agentic-todos/domain": "workspace:*"
+  }
+}

@@ -1,0 +1,8 @@
+node_modules
+dist
+coverage
+apps/*/dist
+packages/*/dist
+demo/*.js
+pnpm-lock.yaml
+

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+
+tsconfig.tsbuildinfo
+
+# Local JSON databases for each CLI app.
+# These are created on demand by the TodoStore and
+# should not be committed to source control.
+apps/**/todos*.json

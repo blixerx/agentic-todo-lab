@@ -1,0 +1,11 @@
+{
+  "name": "@agentic-todos/domain",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/todo.js",
+  "types": "./dist/todo.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  }
+}

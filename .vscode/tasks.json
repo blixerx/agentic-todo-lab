@@ -1,0 +1,156 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build",
+      "type": "shell",
+      "command": "pnpm",
+      "args": ["build"],
+      "group": "build",
+      "problemMatcher": "$tsc"
+    },
+    {
+      "label": "test",
+      "type": "shell",
+      "command": "pnpm",
+      "args": ["test:all"],
+      "group": "test",
+      "problemMatcher": "$tsc"
+    },
+    {
+      "label": "v1: build",
+      "type": "shell",
+      "command": "pnpm",
+      "args": ["run", "build:v1"],
+      "group": "build",
+      "problemMatcher": "$tsc"
+    },
+    {
+      "label": "v1: start",
+      "type": "shell",
+      "command": "pnpm",
+      "args": ["run", "start:v1"]
+    },
+    {
+      "label": "v1: dev",
+      "type": "shell",
+      "command": "pnpm",
+      "args": ["run", "dev:v1"],
+      "isBackground": true,
+      "problemMatcher": "$tsc-watch"
+    },
+    {
+      "label": "v1: test",
+      "type": "shell",
+      "command": "pnpm",
+      "args": ["run", "test:v1"],
+      "group": "test",
+      "problemMatcher": "$tsc"
+    },
+    {
+      "label": "v2: build",
+      "type": "shell",
+      "command": "pnpm",
+      "args": ["run", "build:v2"],
+      "group": "build",
+      "problemMatcher": "$tsc"
+    },
+    {
+      "label": "v2: start",
+      "type": "shell",
+      "command": "pnpm",
+      "args": ["run", "start:v2"]
+    },
+    {
+      "label": "v2: dev",
+      "type": "shell",
+      "command": "pnpm",
+      "args": ["run", "dev:v2"],
+      "isBackground": true,
+      "problemMatcher": "$tsc-watch"
+    },
+    {
+      "label": "v2: test",
+      "type": "shell",
+      "command": "pnpm",
+      "args": ["run", "test:v2"],
+      "group": "test",
+      "problemMatcher": "$tsc"
+    },
+    {
+      "label": "v3: build",
+      "type": "shell",
+      "command": "pnpm",
+      "args": ["run", "build:v3"],
+      "group": "build",
+      "problemMatcher": "$tsc"
+    },
+    {
+      "label": "v3: start",
+      "type": "shell",
+      "command": "pnpm",
+      "args": ["run", "start:v3"]
+    },
+    {
+      "label": "v3: dev",
+      "type": "shell",
+      "command": "pnpm",
+      "args": ["run", "dev:v3"],
+      "isBackground": true,
+      "problemMatcher": "$tsc-watch"
+    },
+    {
+      "label": "v3: test",
+      "type": "shell",
+      "command": "pnpm",
+      "args": ["run", "test:v3"],
+      "group": "test",
+      "problemMatcher": "$tsc"
+    },
+    {
+      "label": "v4: build",
+      "type": "shell",
+      "command": "pnpm",
+      "args": ["run", "build:v4"],
+      "group": "build",
+      "problemMatcher": "$tsc"
+    },
+    {
+      "label": "v4: start",
+      "type": "shell",
+      "command": "pnpm",
+      "args": ["run", "start:v4"]
+    },
+    {
+      "label": "v4: dev",
+      "type": "shell",
+      "command": "pnpm",
+      "args": ["run", "dev:v4"],
+      "isBackground": true,
+      "problemMatcher": "$tsc-watch"
+    },
+    {
+      "label": "v4: test",
+      "type": "shell",
+      "command": "pnpm",
+      "args": ["run", "test:v4"],
+      "group": "test",
+      "problemMatcher": "$tsc"
+    },
+    {
+      "label": "env: LM Studio",
+      "type": "shell",
+      "command": "bash",
+      "args": ["-c", "source scripts/env-lmstudio.sh && exec $SHELL"],
+      "problemMatcher": []
+    },
+    {
+      "label": "reset: todos-json",
+      "type": "shell",
+      "command": "pnpm",
+      "args": ["run", "reset:todos"],
+      "group": "none",
+      "problemMatcher": []
+    }
+  ]
+}

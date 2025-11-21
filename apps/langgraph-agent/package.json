@@ -1,0 +1,26 @@
+{
+  "name": "agentic-todos-langgraph",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "pnpm run build && node --test"
+  },
+  "dependencies": {
+    "@agentic-todos/agent-tools": "workspace:*",
+    "@agentic-todos/config": "workspace:*",
+    "@agentic-todos/domain": "workspace:*",
+    "@agentic-todos/store": "workspace:*",
+    "@clack/prompts": "^0.11.0",
+    "@langchain/core": "^0.3.79",
+    "@langchain/langgraph": "^0.4.9",
+    "@langchain/openai": "^0.3.17",
+    "chalk": "^5.6.2",
+    "langchain": "^0.3.36",
+    "ora": "^9.0.0",
+    "tsx": "^4.20.6"
+  }
+}
